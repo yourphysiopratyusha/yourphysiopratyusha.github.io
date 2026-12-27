@@ -71,32 +71,12 @@
     </script>
     <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
     <link rel="icon" type="image/x-icon" href="favicons/favicon.ico">
-    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        gray: { 100: '#f1f3ec', 200: '#dfe5d9', 300: '#c3cdbf', 400: '#d3e0d4', 500: '#5a6b5f', 600: '#4a5a4f', 700: '#33443a', 800: '#1f3328', 900: '#15231b' },
-                        primary: '#2e4a3b',
-                        accent: '#9a5238',
-                        mint: '#fbf8ef',
-                        'mint-light': '#e8eee4', // blush
-                        'mint-dark': '#dfe5d9',
-                    },
-                    fontFamily: {
-                        'sans': ['Figtree', 'sans-serif'],
-                        'bellefair': ['DM Serif Display', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="css/blog.css">
 </head>
 
 <body class="font-sans text-gray-800">
@@ -117,13 +97,12 @@
         </div>
     </header></div>
 
-    <main class="pb-12">
+    <main class="pt-8 pb-12">
         <article class="max-w-4xl mx-auto px-6">
             <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
                 <!-- Blog Header Image or Banner -->
                 <div class="h-64 bg-primary/10 flex items-center justify-center relative overflow-hidden">
                     <div class="absolute inset-0 bg-gradient-to-b from-transparent to-white/20"></div>
-                    <i class="fas fa-hand-holding-heart text-primary text-8xl opacity-20"></i>
                     <div class="relative z-10 text-center px-6">
                         <h1 class="text-3xl md:text-5xl text-primary font-bellefair leading-tight mb-4">
                             Supporting individuals with EDS and Hypermobility

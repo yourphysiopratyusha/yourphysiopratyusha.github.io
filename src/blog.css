@@ -1,0 +1,9 @@
+@tailwind base;
+
+/* The reset removes paragraph spacing; :where keeps utilities such as mb-12 in charge */
+@layer base {
+    :where(.prose) p { margin: 0 0 1em; }
+}
+
+@tailwind components;
+@tailwind utilities;
