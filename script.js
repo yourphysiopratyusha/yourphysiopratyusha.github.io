@@ -423,29 +423,22 @@ function openServiceModal(serviceId) {
             <div class="mb-6 text-gray-500">${service.subtitle}</div>
             ${service.content}
         `;
-        modal.hidden = false;
+        modal.showModal();
+        modal.querySelector('.modal-box').scrollTop = 0;
         document.body.classList.add('overflow-hidden');
     }
 }
 
 function closeServiceModal() {
     const modal = document.getElementById('serviceModal');
-    if (!modal) return;
-    modal.hidden = true;
-    document.body.classList.remove('overflow-hidden');
+    if (modal) modal.close();
 }
 
-// Close modal when clicking outside
-document.addEventListener('click', function (e) {
+// The dialog handles focus and Escape. Unlock page scroll however it was closed.
+document.addEventListener('DOMContentLoaded', function () {
     const modal = document.getElementById('serviceModal');
-    if (modal && e.target === modal) {
-        closeServiceModal();
-    }
+    if (!modal) return;
+    modal.addEventListener('close', () => document.body.classList.remove('overflow-hidden'));
+    // A click that lands on the dialog itself is a click on the backdrop
+    modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
 });
-
-// Close modal with Escape key
-document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') {
-        closeServiceModal();
-    }
-}); 

@@ -165,41 +165,11 @@
     </script>
     <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg">
     <link rel="icon" type="image/x-icon" href="favicons/favicon.ico">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            corePlugins: { preflight: false },
-            theme: {
-                extend: {
-                    colors: {
-                        gray: { 100: '#f1f3ec', 200: '#dfe5d9', 300: '#c3cdbf', 400: '#d3e0d4', 500: '#5a6b5f', 600: '#4a5a4f', 700: '#33443a', 800: '#1f3328', 900: '#15231b' },
-                        primary: '#2e4a3b',
-                        accent: '#9a5238',
-                        mint: '#fbf8ef', // warm white
-                        'mint-light': '#e8eee4', // blush
-                        'mint-dark': '#dfe5d9', // blush dark
-                    },
-                    fontFamily: {
-                        'sans': ['Figtree', 'sans-serif'],
-                        'bellefair': ['DM Serif Display', 'serif'],
-                    },
-                    keyframes: {
-                        'fade-in': {
-                            '0%': { opacity: '0', transform: 'translateY(20px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' }
-                        }
-                    },
-                    animation: {
-                        'fade-in': 'fade-in 1s ease-out forwards'
-                    }
-                }
-            }
-        }
-    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="site.css">
+    <link rel="stylesheet" href="css/index.css">
     <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -226,14 +196,14 @@
                 <span class="pill"><i></i>Now booking · In-clinic and virtual</span>
                 <h1>Holistic Care in <em>Physiotherapy</em></h1>
                 <p class="serif" style="margin:0;font-size:clamp(22px,2.4vw,30px);line-height:1.2;color:var(--plum)">Empowering YOU to reach YOUR goals!</p>
-                <p class="lead">Physiotherapy in Kanata, Stittsville and Ottawa for EDS and hypermobility, pelvic floor health, and prenatal and postnatal care, plus virtual physiotherapy across Ontario. One-on-one sessions with Pratyusha Kavuluri, B.PT., M.PT., in a safe and non-judgmental space.</p>
+                <p class="lead">One-on-one care with Pratyusha Kavuluri, B.PT., M.PT., in a safe and non-judgmental space.</p>
                 <div class="btn-row">
                     <a class="btn" href="https://yourphysiotherapist.janeapp.com/" target="_blank" rel="noopener">Book an appointment</a>
                     <a class="btn btn-ghost" href="#for-me">Is this for me?</a>
                 </div>
                 <p class="meta">141 Abbeyhill Drive, Ottawa · Over 13 years of experience</p>
             </div>
-            <div class="hero-art"><div class="hero-disc"><img src="images/sprout-animated.svg" alt=""></div></div>
+            <div class="portrait hero-portrait"><img src="profile.webp" alt="Pratyusha Kavuluri, physiotherapist in Kanata, Stittsville and Ottawa" width="1100" height="1144" fetchpriority="high"></div>
         </section>
 
         <section id="about" class="band-blush">
@@ -250,7 +220,7 @@
                     </ul>
                     <div><a class="btn btn-ghost" href="about.html">Meet your physio</a></div>
                 </div>
-                <div class="portrait"><img src="profile.jpg" alt="Pratyusha Kavuluri, physiotherapist in Kanata, Stittsville and Ottawa" width="1868" height="1942" loading="lazy" decoding="async"></div>
+                <div class="hero-art about-art"><div class="hero-disc"><img src="images/sprout-animated.svg" alt="" loading="lazy"></div></div>
             </div>
         </section>
 
@@ -378,7 +348,7 @@
         </div>
     </footer>
 
-    <div id="serviceModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <dialog id="serviceModal" class="modal" aria-labelledby="modalTitle">
         <div class="modal-box">
             <div class="modal-head">
                 <h2 id="modalTitle"></h2>
@@ -386,7 +356,7 @@
             </div>
             <div id="modalContent" class="modal-body"></div>
         </div>
-    </div>
+    </dialog>
 
     <script src="script.js"></script>
 </body>
